@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hi , I'm Martin </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-I'm Martin, a software engineer :computer: working mainly with :snake: Python to process images.
+I'm Martin, a :computer: engineer with a strong intereset in image processing, working mainly with Python but I also know a bit of C++ and C.
 
 #### :muscle: My GitHub Statistics
 
