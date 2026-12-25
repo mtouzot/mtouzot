@@ -1,6 +1,6 @@
 <h1 align="center"><b>Hi , I'm Martin </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
-I'm Martin, a software engineer :computer: working mainly with :snake: Python to process images.
+I'm Martin, a :computer: engineer with a strong intereset in image processing, working mainly with Python but I also know a bit of C++ and C.
 
 #### :muscle: My GitHub Statistics
 
@@ -10,13 +10,13 @@ I'm Martin, a software engineer :computer: working mainly with :snake: Python to
 #### :building_construction: Check out what I'm currently working on
 
 - [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search). (4 days ago)
-- [mtouzot/.github](https://github.com/mtouzot/.github) -  (1 week ago)
+- [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation (1 week ago)
 - [mtouzot/mtouzot.github.io](https://github.com/mtouzot/mtouzot.github.io) - Personnal GitHub Page (3 weeks ago)
 - [pguyot/arm-runner-action](https://github.com/pguyot/arm-runner-action) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment (8 months ago)
 
 #### :open_file_folder: My latest projects
 
-- [mtouzot/.github](https://github.com/mtouzot/.github) - 
+- [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation
 - [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search).
 - [mtouzot/my-python-template](https://github.com/mtouzot/my-python-template) - My Python template repository
 - [mtouzot/pixmas-star](https://github.com/mtouzot/pixmas-star) - A programmable christmas tree star for Raspberry Pi by ModMyPi
@@ -41,6 +41,7 @@ I'm Martin, a software engineer :computer: working mainly with :snake: Python to
 
 #### :books: Latest releases I've contributed to
 
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) ([v0.3.1](https://github.com/mtouzot/jaquette/releases/tag/v0.3.1), today) - Unofficial Python client for the public MyBluray API (cover art and title search).
 - [pguyot/arm-runner-action](https://github.com/pguyot/arm-runner-action) ([v2.6.5](https://github.com/pguyot/arm-runner-action/releases/tag/v2.6.5), 2 years ago) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment
 
 #### 📫 How to reach me
