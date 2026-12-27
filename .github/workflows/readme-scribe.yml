@@ -1,0 +1,44 @@
+name: Update README
+
+on:
+  push:
+    branches:
+      - "**"
+  workflow_dispatch:
+  schedule:
+    - cron: "30 1 * * *"
+      timezone: "Europe/Paris"
+
+concurrency:
+  group: update-readme-${{ github.ref_name }}
+  queue: max
+
+jobs:
+  markscribe:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - name: Generate README
+        uses: freifunkMUC/readme-scribe@61fd51e66e43ba0240b871bd94e34f1c19817c01
+        env:
+          GITHUB_TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
+        with:
+          template: "templates/README.md.tpl"
+          writeTo: "README.md"
+
+      - name: Commit and push README
+        uses: stefanzweifel/git-auto-commit-action@ba8f12b1ba51822476f48735ae8e6308bd9f8be6
+        with:
+          branch: ${{ github.ref_name }}
+          commit_message: Update generated README
+          commit_user_name: readme-scribe 🤖
+          commit_user_email: actions@github.com
+          commit_author: readme-scribe 🤖 <actions@github.com>
