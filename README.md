@@ -1,0 +1,56 @@
+<h1 align="center"><b>Hi , I'm Martin </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+
+I'm Martin, a computer science engineer working mainly with Python but I do know a little about C ++ and C too (but I'm a bit rusty).
+
+You'll find there things I could be working on during my spare time between two movies screenings.
+
+#### 📚 My GitHub Statistics
+
+[![My GitHub Stats](https://github-stats-extended.vercel.app/api/?username=mtouzot&count_private=true&theme=transparent&showicons=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&include_all_commits=true&rank_icon=percentile)]()
+[![My GitHub Language Stats](https://github-stats-extended.vercel.app/api/top-langs/?username=mtouzot&langs_count=6&theme=transparent)]()
+
+#### ✍️ Check out what I'm currently working on
+
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search). (6 days ago)
+- [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation (1 week ago)
+- [mtouzot/mtouzot.github.io](https://github.com/mtouzot/mtouzot.github.io) - Personnal GitHub Page (3 weeks ago)
+- [pguyot/arm-runner-action](https://github.com/pguyot/arm-runner-action) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment (8 months ago)
+
+#### 📚 My latest projects
+
+- [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search).
+- [mtouzot/my-python-template](https://github.com/mtouzot/my-python-template) - My Python template repository
+- [mtouzot/pixmas-star](https://github.com/mtouzot/pixmas-star) - A programmable christmas tree star for Raspberry Pi by ModMyPi
+- [mtouzot/advents-of-code](https://github.com/mtouzot/advents-of-code) - Yet another Advents of Code repo
+- [mtouzot/lytroIO](https://github.com/mtouzot/lytroIO) - A C++ library to parse Lytro files
+- [mtouzot/mtouzot.github.io](https://github.com/mtouzot/mtouzot.github.io) - Personnal GitHub Page
+- [mtouzot/GameBEye](https://github.com/mtouzot/GameBEye) - A small Python Library to process Game Boy Camera images
+- [mtouzot/MontyHallSolver](https://github.com/mtouzot/MontyHallSolver) - A Python project to solve Monty Hall Problem
+
+#### 🍴 My recent forks
+
+- [mtouzot/libgphoto2](https://github.com/mtouzot/libgphoto2) - The libgphoto2 camera access and control library.
+- [mtouzot/pypkg-factory](https://github.com/mtouzot/pypkg-factory) - Yet another Cookiecutter template for a Python package.
+- [mtouzot/rpi-imager](https://github.com/mtouzot/rpi-imager) - The home of Raspberry Pi Imager, a user-friendly tool for creating bootable media for Raspberry Pi devices.
+- [mtouzot/pynab](https://github.com/mtouzot/pynab) - Nabaztag en Python pour RaspberryPi
+- [mtouzot/gazetteer-entity-parser](https://github.com/mtouzot/gazetteer-entity-parser) - Rust library for parsing and resolving entity values based on a gazetteer
+- [mtouzot/snips-nlu-parsers](https://github.com/mtouzot/snips-nlu-parsers) - Rust crate for entity parsing
+- [mtouzot/kaldi](https://github.com/mtouzot/kaldi) - kaldi-asr/kaldi is the official location of the Kaldi project.
+- [mtouzot/arm-runner-action](https://github.com/mtouzot/arm-runner-action) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment
+- [mtouzot/Formation-Tdd-Craft-Python](https://github.com/mtouzot/Formation-Tdd-Craft-Python) - 
+- [mtouzot/isbnlib](https://github.com/mtouzot/isbnlib) - python library to validate, clean, transform and get metadata of ISBN strings (for devs).
+
+#### 📦 Latest releases I've contributed to
+
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) ([v0.3.1](https://github.com/mtouzot/jaquette/releases/tag/v0.3.1), 2 days ago) - Unofficial Python client for the public MyBluray API (cover art and title search).
+- [pguyot/arm-runner-action](https://github.com/pguyot/arm-runner-action) ([v2.6.5](https://github.com/pguyot/arm-runner-action/releases/tag/v2.6.5), 2 years ago) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment
+
+#### 📫 How to reach me
+
+- Blog: [mtouzot.github.io](https://mtouzot.github.io/)
+- Mail: [mtouzot@proton.me](mailto:mtouzot@proton.me)
+
+Want your own self-generating profile page? Check out [readme-scribe](https://github.com/freifunkMUC/readme-scribe)!
+
+<!-- comments will be preserved -->
