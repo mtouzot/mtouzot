@@ -11,13 +11,16 @@ You'll find there things I could be working on during my spare time between two 
 
 #### ✍️ Check out what I'm currently working on
 
-- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search). (6 days ago)
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search). (today)
+- [mtouzot/Koppaidex](https://github.com/mtouzot/Koppaidex) - An unofficial Python client for retrieving Nintendo game information and prices across multiple regions (EU, NA and JP). (1 day ago)
+- [gphoto/libgphoto2](https://github.com/gphoto/libgphoto2) - The libgphoto2 camera access and control library. (5 days ago)
 - [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation (1 week ago)
 - [mtouzot/mtouzot.github.io](https://github.com/mtouzot/mtouzot.github.io) - Personnal GitHub Page (3 weeks ago)
 - [pguyot/arm-runner-action](https://github.com/pguyot/arm-runner-action) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment (8 months ago)
 
 #### 📚 My latest projects
 
+- [mtouzot/Koppaidex](https://github.com/mtouzot/Koppaidex) - An unofficial Python client for retrieving Nintendo game information and prices across multiple regions (EU, NA and JP).
 - [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation
 - [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search).
 - [mtouzot/my-python-template](https://github.com/mtouzot/my-python-template) - My Python template repository
@@ -39,11 +42,12 @@ You'll find there things I could be working on during my spare time between two 
 - [mtouzot/kaldi](https://github.com/mtouzot/kaldi) - kaldi-asr/kaldi is the official location of the Kaldi project.
 - [mtouzot/arm-runner-action](https://github.com/mtouzot/arm-runner-action) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment
 - [mtouzot/Formation-Tdd-Craft-Python](https://github.com/mtouzot/Formation-Tdd-Craft-Python) - 
-- [mtouzot/isbnlib](https://github.com/mtouzot/isbnlib) - python library to validate, clean, transform and get metadata of ISBN strings (for devs).
+- [mtouzot/asm-lessons](https://github.com/mtouzot/asm-lessons) - FFMPEG Assembly Language Lessons
 
 #### 📦 Latest releases I've contributed to
 
-- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) ([v0.3.1](https://github.com/mtouzot/jaquette/releases/tag/v0.3.1), 2 days ago) - Unofficial Python client for the public MyBluray API (cover art and title search).
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) ([v0.3.1](https://github.com/mtouzot/jaquette/releases/tag/v0.3.1), 3 days ago) - Unofficial Python client for the public MyBluray API (cover art and title search).
+- [gphoto/libgphoto2](https://github.com/gphoto/libgphoto2) ([v2.5.34](https://github.com/gphoto/libgphoto2/releases/tag/v2.5.34), 7 months ago) - The libgphoto2 camera access and control library.
 - [pguyot/arm-runner-action](https://github.com/pguyot/arm-runner-action) ([v2.6.5](https://github.com/pguyot/arm-runner-action/releases/tag/v2.6.5), 2 years ago) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment
 
 #### 📫 How to reach me
