@@ -11,16 +11,18 @@ You'll find there things I could be working on during my spare time between two 
 
 #### ✍️ Check out what I'm currently working on
 
-- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search). (3 days ago)
-- [mtouzot/pyrawg](https://github.com/mtouzot/pyrawg) - An unofficial Python API wrapper for RAWG.io (3 days ago)
-- [mtouzot/Koppaidex](https://github.com/mtouzot/Koppaidex) - An unofficial Python client for retrieving Nintendo game information and prices across multiple regions (EU, NA and JP). (4 days ago)
+- [mtouzot/PySXdb](https://github.com/mtouzot/PySXdb) - A Python scrapper to fetch information on PlayStation DataCenter. (1 day ago)
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search). (4 days ago)
+- [mtouzot/pyrawg](https://github.com/mtouzot/pyrawg) - An unofficial Python API wrapper for RAWG.io (4 days ago)
+- [mtouzot/Koppaidex](https://github.com/mtouzot/Koppaidex) - An unofficial Python client for retrieving Nintendo game information and prices across multiple regions (EU, NA and JP). (5 days ago)
 - [gphoto/libgphoto2](https://github.com/gphoto/libgphoto2) - The libgphoto2 camera access and control library. (1 week ago)
 - [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation (2 weeks ago)
-- [mtouzot/mtouzot.github.io](https://github.com/mtouzot/mtouzot.github.io) - Personnal GitHub Page (4 weeks ago)
+- [mtouzot/mtouzot.github.io](https://github.com/mtouzot/mtouzot.github.io) - Personnal GitHub Page (1 month ago)
 - [pguyot/arm-runner-action](https://github.com/pguyot/arm-runner-action) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment (8 months ago)
 
 #### 📚 My latest projects
 
+- [mtouzot/PySXdb](https://github.com/mtouzot/PySXdb) - A Python scrapper to fetch information on PlayStation DataCenter.
 - [mtouzot/pyrawg](https://github.com/mtouzot/pyrawg) - An unofficial Python API wrapper for RAWG.io
 - [mtouzot/Koppaidex](https://github.com/mtouzot/Koppaidex) - An unofficial Python client for retrieving Nintendo game information and prices across multiple regions (EU, NA and JP).
 - [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation
@@ -30,7 +32,6 @@ You'll find there things I could be working on during my spare time between two 
 - [mtouzot/advents-of-code](https://github.com/mtouzot/advents-of-code) - Yet another Advents of Code repo
 - [mtouzot/lytroIO](https://github.com/mtouzot/lytroIO) - A C++ library to parse Lytro files
 - [mtouzot/mtouzot.github.io](https://github.com/mtouzot/mtouzot.github.io) - Personnal GitHub Page
-- [mtouzot/GameBEye](https://github.com/mtouzot/GameBEye) - A small Python Library to process Game Boy Camera images
 
 #### 🍴 My recent forks
 
@@ -47,7 +48,7 @@ You'll find there things I could be working on during my spare time between two 
 
 #### 📦 Latest releases I've contributed to
 
-- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) ([v0.3.1](https://github.com/mtouzot/jaquette/releases/tag/v0.3.1), 6 days ago) - Unofficial Python client for the public MyBluray API (cover art and title search).
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) ([v0.3.1](https://github.com/mtouzot/jaquette/releases/tag/v0.3.1), 1 week ago) - Unofficial Python client for the public MyBluray API (cover art and title search).
 - [gphoto/libgphoto2](https://github.com/gphoto/libgphoto2) ([v2.5.34](https://github.com/gphoto/libgphoto2/releases/tag/v2.5.34), 7 months ago) - The libgphoto2 camera access and control library.
 - [pguyot/arm-runner-action](https://github.com/pguyot/arm-runner-action) ([v2.6.5](https://github.com/pguyot/arm-runner-action/releases/tag/v2.6.5), 2 years ago) - Run tests natively and build images directly from GitHub Actions using a chroot-based virtualized Raspberry Pi (raspios/raspbian) environment
 
