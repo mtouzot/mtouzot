@@ -11,10 +11,10 @@ You'll find there things I could be working on during my spare time between two 
 
 #### ✍️ Check out what I'm currently working on
 
-- [mtouzot/PySXdb](https://github.com/mtouzot/PySXdb) - A Python scrapper to fetch information on PlayStation DataCenter. (1 day ago)
-- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search). (4 days ago)
-- [mtouzot/pyrawg](https://github.com/mtouzot/pyrawg) - An unofficial Python API wrapper for RAWG.io (4 days ago)
-- [mtouzot/Koppaidex](https://github.com/mtouzot/Koppaidex) - An unofficial Python client for retrieving Nintendo game information and prices across multiple regions (EU, NA and JP). (5 days ago)
+- [mtouzot/PySXdb](https://github.com/mtouzot/PySXdb) - A Python scrapper to fetch information on PlayStation DataCenter. (2 days ago)
+- [mtouzot/jaquette](https://github.com/mtouzot/jaquette) - Unofficial Python client for the public MyBluray API (cover art and title search). (5 days ago)
+- [mtouzot/pyrawg](https://github.com/mtouzot/pyrawg) - An unofficial Python API wrapper for RAWG.io (5 days ago)
+- [mtouzot/Koppaidex](https://github.com/mtouzot/Koppaidex) - An unofficial Python client for retrieving Nintendo game information and prices across multiple regions (EU, NA and JP). (6 days ago)
 - [gphoto/libgphoto2](https://github.com/gphoto/libgphoto2) - The libgphoto2 camera access and control library. (1 week ago)
 - [mtouzot/.github](https://github.com/mtouzot/.github) - My GitHub workflows, templates, and automation (2 weeks ago)
 - [mtouzot/mtouzot.github.io](https://github.com/mtouzot/mtouzot.github.io) - Personnal GitHub Page (1 month ago)
